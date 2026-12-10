@@ -1,0 +1,24 @@
+# Music files are copyrighted and stay local
+/music/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Build output and dependencies
+node_modules/
+target/
+/public/build
+/public/hot
+/bootstrap/ssr
+.vite/
+
+# Logs and local data
+*.log
+*.sqlite
+
+# macOS
+.DS_Store
